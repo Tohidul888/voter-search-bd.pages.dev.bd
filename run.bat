@@ -1,0 +1,1 @@
+@echo off\ncd /d "%~dp0"\ncall .venv\\Scripts\\activate\nfor /f "tokens=1,* delims==" %%A in (.env) do if not "%%A"=="" set "%%A=%%B"\npython app.py\npause\n

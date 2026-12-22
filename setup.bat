@@ -1,0 +1,1 @@
+@echo off\ncd /d "%~dp0"\npy -3 -m venv .venv\ncall .venv\\Scripts\\activate\npython -m pip install --upgrade pip\npip install -r requirements.txt\nif not exist .env copy .env.example .env\necho Edit .env and set APP_SECRET before running.\npause\n
